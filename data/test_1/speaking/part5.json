@@ -1,0 +1,23 @@
+{
+  "part": 5,
+  "title": "Comparing and Persuading",
+  "type": "speaking",
+  "instructions": "Choose ONE of the two options shown, then persuade the listener that your choice is the better one. You have 60 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 60,
+  "response_time": 60,
+  "prompt": "Your niece has a two-week break from school, and to keep her entertained, you are looking at summer camps you could suggest to her. You find two suitable options. Using the pictures and information below, choose the option that you prefer. In the next section, you will need to persuade your niece’s mother that your choice is the better choice.",
+  "prompt_context": "Instructions This task is made up of THREE parts: • Choose an option • Preparation time • Speaking\n\nIf you do not choose an option, the computer will choose one for you. You do not need to speak for this part.",
+  "image_url": "",
+  "tips": [
+    "State your choice clearly in the first sentence.",
+    "Give 2–3 reasons that directly compare your option to the other.",
+    "Address one likely objection ('I know it costs more, but…').",
+    "Close with a confident recommendation."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Comparing and Persuading"
+  },
+  "sections": []
+}

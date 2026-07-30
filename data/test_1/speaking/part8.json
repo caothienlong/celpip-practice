@@ -1,0 +1,23 @@
+{
+  "part": 8,
+  "title": "Describing an Unusual Situation",
+  "type": "speaking",
+  "instructions": "Describe what you see in detail to someone who cannot see it. You have 30 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 60,
+  "prompt": "While driving, you see a car that you think is unsafe. You call 911 (you have a hands-free phone), and the police answer your call. Now describe in detail what you see, and explain why you think it is unsafe.",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Start by saying who you are speaking to and why.",
+    "Describe the scene/object using size, colour, shape and position.",
+    "Explain why it is unusual or important.",
+    "End with a clear question or request to the listener."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Describing an Unusual Situation"
+  },
+  "sections": []
+}

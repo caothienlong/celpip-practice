@@ -1,0 +1,23 @@
+{
+  "part": 4,
+  "title": "Making Predictions",
+  "type": "speaking",
+  "instructions": "Look at the picture and predict what will most probably happen next. You have 30 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 60,
+  "prompt": "In this picture, what do you think will most probably happen next?",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Briefly describe the current scene, then move to predictions.",
+    "Use future forms: 'is going to…', 'will probably…', 'might…'.",
+    "Justify each prediction with what you see in the picture.",
+    "Give at least two distinct predicted outcomes."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Making Predictions"
+  },
+  "sections": []
+}

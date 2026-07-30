@@ -1,0 +1,23 @@
+{
+  "part": 7,
+  "title": "Expressing Opinions",
+  "type": "speaking",
+  "instructions": "State your opinion on the question and support it with reasons. You have 30 seconds to prepare and 90 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 90,
+  "prompt": "Question: Do you think Canada should spend money on preserving its historical sites or spend money on scientific research and advances? Explain your reasons.",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Give a one-sentence opinion at the start ('I think that…').",
+    "Support it with 2–3 reasons, each backed by a brief example.",
+    "Use linking phrases: 'firstly', 'on the other hand', 'overall'.",
+    "Restate your opinion in the conclusion."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Expressing Opinions"
+  },
+  "sections": []
+}

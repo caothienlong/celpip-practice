@@ -1,0 +1,23 @@
+{
+  "part": 6,
+  "title": "Dealing with a Difficult Situation",
+  "type": "speaking",
+  "instructions": "Choose ONE of the two scenarios. Speak directly to the person described. You have 60 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 60,
+  "response_time": 60,
+  "prompt": "You and Mike work in a department store, and Mike is talking to a customer who wants to return a coffeemaker he bought there. The customer doesn’t have his receipt, but you remember selling him the coffeemaker the day before. Mike is refusing to refund the coffeemaker, but the customer is getting upset and just wants his money back.",
+  "prompt_context": "Choose ONE: EITHER Explain to Mike that you sold the coffeemaker to the man the day before, and he should give a full refund. OR Explain to the customer that the store policy is that you must have the original receipt to return an item, so he cannot get a refund for the coffeemaker.",
+  "image_url": "",
+  "tips": [
+    "Pick the side you can defend most easily.",
+    "Acknowledge the other person's feelings before explaining yours.",
+    "Be polite but firm — use softeners like 'I understand, but…'.",
+    "Suggest a next step or compromise to close on a positive note."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Dealing with a Difficult Situation"
+  },
+  "sections": []
+}

@@ -1,0 +1,23 @@
+{
+  "part": 3,
+  "title": "Describing a Scene",
+  "type": "speaking",
+  "instructions": "Describe what is happening in the picture so that someone who cannot see it understands the scene. You have 30 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 60,
+  "prompt": "Describe some things that are happening in the picture below as well as you can. The person with whom you are speaking cannot see the picture.",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Start with the overall scene (location, who is there).",
+    "Move from foreground to background, or left to right.",
+    "Use present continuous: 'A man is holding…', 'two children are…'.",
+    "Mention 5–7 distinct details — actions, objects, expressions."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Describing a Scene"
+  },
+  "sections": []
+}

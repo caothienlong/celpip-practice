@@ -1,0 +1,23 @@
+{
+  "part": 1,
+  "title": "Giving Advice",
+  "type": "speaking",
+  "instructions": "Read the situation, then advise the person. You have 30 seconds to prepare and 90 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 90,
+  "prompt": "Your friend wants to rent a movie tonight. Give your friend advice about which movie to rent and explain why it is a good movie.",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Open with one clear recommendation.",
+    "Give two concrete reasons supported by short examples.",
+    "Speak directly to the person (use 'you').",
+    "Finish with a polite closing line, e.g. 'Hope this helps!'"
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Giving Advice"
+  },
+  "sections": []
+}

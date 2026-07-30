@@ -1,0 +1,23 @@
+{
+  "part": 2,
+  "title": "Talking about a Personal Experience",
+  "type": "speaking",
+  "instructions": "Talk about a personal experience that matches the prompt. You have 30 seconds to prepare and 60 seconds to speak.",
+  "preparation_time": 30,
+  "response_time": 60,
+  "prompt": "Talk about a time when you interacted with an animal. Maybe you can talk about a family pet, a farm or zoo animal, or an animal in the wild. What kind of animal was it, what happened, and why do you remember the experience?",
+  "prompt_context": "",
+  "image_url": "",
+  "tips": [
+    "Pick a single, specific memory — not a general topic.",
+    "Cover who/what/when/where briefly, then focus on why it mattered.",
+    "Use past-tense narrative ('I went…', 'we decided…').",
+    "End with a short reflection on the takeaway."
+  ],
+  "source": {
+    "set": 1,
+    "practice_test": 1,
+    "subtitle": "Talking about a Personal Experience"
+  },
+  "sections": []
+}
