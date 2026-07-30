@@ -25,6 +25,12 @@
             text-decoration: none; font-weight: 600; font-size: 0.9em; transition: background 0.2s;
         }
         .answer-key-header-btn:hover { background: #218838; }
+        .back-to-test-btn {
+            background: #6c757d; color: white; padding: 8px 16px; border-radius: 5px;
+            text-decoration: none; font-weight: 600; font-size: 0.9em; white-space: nowrap;
+            transition: background 0.2s;
+        }
+        .back-to-test-btn:hover { background: #5a6268; }
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.8; } }
         .question-counter { background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 5px; }
 
@@ -215,6 +221,7 @@
     <div class="celpip-header">
         <h1 id="headerTitle">Test {{ test_num }} – Listening – {{ section.title }}</h1>
         <div class="header-right">
+            <a href="/test/{{ test_num }}" class="back-to-test-btn">← Back to Test {{ test_num }}</a>
             <a href="/test/{{ test_num }}/listening/answer-key" class="answer-key-header-btn">📝 Answer Key</a>
             <div class="question-counter" id="questionCounter">{{ section.num_questions }} Questions</div>
             <div class="timer-box" id="timer">
