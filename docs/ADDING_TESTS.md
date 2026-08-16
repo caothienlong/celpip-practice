@@ -17,8 +17,10 @@ audit:
 python scripts/map_source_pdf.py "pdftotext/READING 6-10.pdf" --first-test 11
 ```
 
-`READING 6-10.pdf` has a text layer (no OCR needed) and complete answer keys for
-all 40 parts. Measured part start pages:
+`READING 6-10.pdf` has complete answer keys for all 40 parts, but **only part of it
+is machine-readable text — every passage that carries a drop-down is an embedded
+image and needs OCR**. See [Extracting the content](#-extracting-the-content) below
+before you start authoring. Measured part start pages:
 
 | Test | SET | P1 | P2 | P3 | P4 |
 |------|-----|----|----|----|----|
@@ -51,6 +53,65 @@ The validator catches the failure modes that are invisible in the browser —
 out-of-range `answer` indices, `__DROPDOWN_N__` placeholders with no matching
 question (and questions with no placeholder), wrong question counts, and missing
 `part2_diagram.png` files.
+
+## 🔤 Extracting the content
+
+`READING 6-10.pdf` is **half text, half images**. Everything that is a plain block of
+prose or a list of options extracts cleanly with `pdftotext`. Everything that carries a
+drop-down — the Part 1 response, the Part 2 email, the Part 3 statements and the Part 4
+comment — was pasted into the book as a screenshot and has **no text layer at all**.
+
+Running `pdftotext` alone and not noticing this is the single easiest way to author a
+part that looks finished but is missing its entire response passage.
+
+Page numbers below are for **Test 11** (part start pages are in the table above; the same
+layout repeats for every test, offset by that test's start page).
+
+| Content | Test 11 page | How to extract |
+|---|---|---|
+| Part 1 main letter | 1–2 | `pdftotext` |
+| Part 1 Q1–6 stems and options | 2–3 | `pdftotext` |
+| **Part 1 response passage** (`__DROPDOWN_7..11__`) | **4** | **OCR** |
+| Part 1 Q7–11 options | 4–5 | `pdftotext` |
+| **Part 2 diagram** | **7** | **crop → `part2_diagram.png`** |
+| **Part 2 email body** (`__DROPDOWN_1..5__`) | **8–9** | **OCR** |
+| Part 2 Q1–8 options | 9–11 | `pdftotext` |
+| Part 3 passage A–D | 12 | `pdftotext` |
+| **Part 3 Q1–9 statements** | **13** | **OCR** |
+| Part 4 article | 15 | `pdftotext` |
+| Part 4 Q1–5 stems and options | 16–17 | `pdftotext` |
+| **Part 4 comment passage** (`__DROPDOWN_6..10__`) | **17** | **OCR** |
+| Part 4 Q6–10 options | 18 | `pdftotext` |
+| Answer keys (all 4 parts) | 11, 14, 19 | `pdftotext` |
+
+Some pages carry a screenshot that merely repeats question stems already present in the
+text layer (Test 11 pages 2 and 16). Those are redundant — prefer the text layer, which
+needs no proofreading.
+
+### The OCR recipe
+
+This is what Test 11 was authored with.
+
+```bash
+# 1. See what images a page actually holds (width/height tells you which is the passage)
+pdfimages -list -f 4 -l 4 "pdftotext/READING 6-10.pdf"
+
+# 2. Extract them as PNG
+pdfimages -png -f 4 -l 4 "pdftotext/READING 6-10.pdf" /tmp/pg
+
+# 3. OCR. --psm 6 ("assume a uniform block of text") is what suits these crops;
+#    the default page-segmentation mode garbles the drop-down passages.
+tesseract /tmp/pg-000.png - --psm 6
+```
+
+Install with `brew install poppler tesseract` (`poppler` provides `pdftotext`/`pdfimages`).
+
+**Always proofread OCR output against the rendered page before pasting it into JSON.**
+Tesseract reliably mangles two things in this book:
+
+- the drop-down arrow glyph, which comes out as stray `v`, `¥`, `M`, `MM` or `i` — delete
+  these and put a `__DROPDOWN_N__` placeholder where the numbered blank was;
+- `|` for `I`, and hyphenation across line breaks (`home-\nmaintenance` → `homemaintenance`).
 
 ## 📁 Structure
 

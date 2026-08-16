@@ -21,8 +21,13 @@ Source files are gitignored — they are large and copyrighted.
 transcript PDF is needed, and the two `.docx` files are redundant copies for tests
 11 and 20.
 
-Both new books have a real text layer, so `pdftotext` extracts them directly — no
-OCR step (the SET 1–5 reading content required tesseract).
+`LISTENING 6-10.pdf` has a real text layer throughout, so `pdftotext` extracts it
+directly and no OCR step is needed for listening content.
+
+> This is **not** true of the companion reading book. `READING 6-10.pdf` stores every
+> drop-down passage as an embedded image and does need OCR — see
+> [ADDING_TESTS.md](ADDING_TESTS.md#-extracting-the-content). Do not generalise the
+> listening book's clean text layer to it.
 
 ### Tooling
 
@@ -123,9 +128,18 @@ Measured page boundaries in `LISTENING 6-10.pdf` (288 pages), from
 | 19 | 10 | 232 | 237 | 239 | 241 | 243 | 246 | 267 |
 | 20 | 10 | 249 | 254 | 256 | 258 | 261 | 264 | 278 |
 
-Each part's answer key is printed at the end of that part's own pages. Source
-quality is markedly better than SET 1–5: the only gap in all 380 questions is
-**test 11 Part 5 Q1**, whose answer must be reconstructed from the transcript.
+Each part's answer key is printed at the end of that part's own pages.
+
+The source is not complete, though: a number of Part 1 question blocks are simply
+absent from the book, and Part 1 questions are *spoken* rather than printed, so the
+page supplies neither the stem nor the three distractors. **Do not invent these.**
+Every known gap is tracked in [SOURCE_GAPS.md](SOURCE_GAPS.md); author the questions
+that have complete source data and leave the gaps recorded there. Regenerate that
+register with:
+
+```bash
+python scripts/audit_source_gaps.py "pdftotext/LISTENING 6-10.pdf" --first-test 11
+```
 
 ### SET Boundaries in Questions PDF (Line Numbers)
 
@@ -536,7 +550,7 @@ Replace `test_X` with the actual test number.
 
 ```bash
 python app.py
-# Visit http://localhost:5000
+# Visit the URL printed on startup (http://127.0.0.1:5050 by default)
 # Navigate to the test and select Listening
 ```
 
@@ -673,6 +687,47 @@ python scripts/gdrive_to_cloudinary.py \
 ```
 
 See `scripts/gdrive_to_cloudinary.py --help` for all options.
+
+### Uploading from a local folder (restricted Drive shares)
+
+`--folder` only works when the Drive folder is shared as "Anyone with the link".
+For a private folder, download the files yourself and point the script at the
+local directory instead — no other step changes, and this is the path to use for
+tests 11–20.
+
+```bash
+# 1. Download that test's media from Drive into one folder, named per the
+#    convention below. One folder per test, 27 files each.
+
+# 2. Dry run first: validates every filename and lists anything missing or
+#    unexpected, without uploading.
+python scripts/gdrive_to_cloudinary.py \
+  --local ~/Downloads/test_11_listening --dry-run
+
+# 3. Upload and rewrite the JSON URLs in a single pass.
+python scripts/gdrive_to_cloudinary.py \
+  --local ~/Downloads/test_11_listening \
+  --cloudinary-folder "celpip/test_11/listening" \
+  --update-json data/test_11/listening
+
+# If the files are already on Cloudinary and only the JSON needs the URLs:
+python scripts/gdrive_to_cloudinary.py \
+  --update-json-only data/test_11/listening celpip/test_11/listening
+```
+
+The dry run is worth doing every time: `validate_filenames` in the script knows
+the exact 27-file set a complete test needs, so a typo or a missing question
+audio surfaces before anything is uploaded rather than as a silently dead
+`<audio>` tag later.
+
+Afterwards, confirm every URL actually resolves:
+
+```bash
+python scripts/validate_test_data.py 11 --skill listening --check-media
+```
+
+Cloudinary credentials come from `.env` (see [Cloudinary Setup](#cloudinary-setup-one-time));
+`.env.example` lists the three variable names. Never commit real values.
 
 ### Audio File Naming Convention
 

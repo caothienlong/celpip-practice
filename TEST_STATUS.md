@@ -61,12 +61,26 @@ from the SET 1-5 question and transcript PDFs, with media hosted on Cloudinary.
 
 ### Tests 11-20
 Source material is in `pdftotext/` (`READING 6-10.pdf`, `LISTENING 6-10.pdf`).
-No JSON parsed yet.
 
-Both books have a text layer (no OCR needed) and follow the same two-tests-per-SET
-layout as SETs 1-5, so SET 6 → tests 11-12 through SET 10 → tests 19-20. The
-listening book embeds its own transcripts. Answer keys are complete except for
-test 11 Part 5 Q1. Run `scripts/map_source_pdf.py` for the page boundary map.
+| | Reading | Listening |
+|---|---|---|
+| Test 11 | ✅ Complete (4/4 parts, answer keys verified) | ⬜ Not started |
+| Tests 12-20 | ⬜ Not started | ⬜ Not started |
+
+Both books follow the same two-tests-per-SET layout as SETs 1-5, so SET 6 → tests
+11-12 through SET 10 → tests 19-20, and the listening book embeds its own
+transcripts. Run `scripts/map_source_pdf.py` for the page boundary map.
+
+Two things to know before authoring:
+
+- **The reading book is only half text.** Every passage carrying a drop-down —
+  Part 1's response, Part 2's email, Part 3's statements, Part 4's comment — is an
+  embedded image and needs OCR. `pdftotext` alone silently yields a part with no
+  response passage. Recipe in `docs/ADDING_TESTS.md`.
+- **The source has holes.** 25 listening and 11 reading gaps are tracked in
+  `docs/SOURCE_GAPS.md` — mostly Part 1 question blocks that were never printed.
+  Author what has complete data and leave the gaps recorded; do not invent them.
+  Regenerate with `scripts/audit_source_gaps.py`.
 
 The open dependency is listening media: tests 11-20 need 270 audio/video files
 (27 per test) uploaded to Cloudinary. Reading has no media dependency.
@@ -100,8 +114,9 @@ listening audio and video are hosted on Cloudinary under `celpip/test_N/listenin
 
 ## 📚 Documentation
 
-- **docs/ADDING_TESTS.md** - Guide for adding Reading content
+- **docs/ADDING_TESTS.md** - Guide for adding Reading content (incl. the OCR recipe)
 - **docs/ADDING_LISTENING_TESTS.md** - Guide for adding Listening content
+- **docs/SOURCE_GAPS.md** - Questions the source books never printed
 - **docs/CONFIG_GUIDE.md** - Configuration options
 
 ---
@@ -125,6 +140,19 @@ python scripts/validate_test_data.py 11 --strict
 python scripts/create_test_template.py 11-20
 ```
 
+### Check authored answers against the book:
+```bash
+# validate_test_data.py proves an index is in range; this proves it is right
+python scripts/check_answer_keys.py 11 --skill reading
+```
+
+### Re-audit the source books for gaps:
+```bash
+python scripts/audit_source_gaps.py \
+  "pdftotext/LISTENING 6-10.pdf" "pdftotext/READING 6-10.pdf" \
+  --first-test 11 --markdown docs/SOURCE_GAPS.md
+```
+
 ---
 
 ## 🎊 Status Summary
@@ -135,7 +163,8 @@ We now have:
 - ✅ Sequential state machine (passage → 1 question at a time → next passage)
 - ✅ Play-once audio, per-question timer, Practice + Test Mode for Listening
 - ✅ Question-specific images, "Skip to Questions" on all parts, Cloudinary audio
-- ⬜ Tests 11-20 (source material available, not yet parsed)
+- ✅ Reading Test 11 (source tooling proven end to end)
+- ⬜ Tests 11-20 otherwise (source available; see `docs/SOURCE_GAPS.md`)
 - ⬜ Writing and Speaking modules
 
 ---
