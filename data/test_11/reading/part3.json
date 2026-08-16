@@ -1,0 +1,129 @@
+{
+  "part": 3,
+  "title": "Reading for Information",
+  "type": "information",
+  "instructions": "Read the following passage and answer the questions. Decide which paragraph (A to D) has the information given in each statement. Select E if the information is not given in any of the paragraphs.",
+  "sections": [
+    {
+      "section_type": "passage",
+      "title": "Reading Passage",
+      "content": "A. \"Snowbirds\" are characteristic of, and perhaps even unique to, Canada. The term refers not only to birds who prefer to avoid the frigid weather by migrating south, but to people, most typically retirees, who do the same. Since Canadian citizens are allowed to reside in the United States for a maximum of 182 days during a 12-month period, many take advantage of this every November by heading south until spring. Florida is perhaps the most popular US destination for snowbirds, but others choose to spend the winter months in South Carolina, Georgia, or Arizona.\n\nB. Though seemingly ideal to most Canadians, the main drawback of this lifestyle is the expense of being a snowbird. First, there is the cost of the trip. Snowbirds who drive to sunny US destinations each year must consider the cost of fuel and, due to the distance involved, typically the cost of at least one night in a hotel. Some snowbirds travel by motorhome to avoid hotels, though what is saved in accommodation costs is often made up for in higher gas spending. Snowbirds who prefer to fly must consider the cost of the plane ticket, as well as the added expense of renting a vehicle for the duration of their stay.\n\nC. The second and most considerable expense related to going south is the price of owning or renting a second home. Some snowbirds choose to invest in a motorhome. This is a huge strain on the budget initially, but believed by some to be more economical over the long term. However, most snowbirds either rent or own a condo or house in the United States. Many people believe that this expense will be offset by not using their home back in Canada for the winter, but they still have to pay property taxes during their absence. Furthermore, many need to continue paying for gas and other utilities. Further still, although services such as phone, television, and internet can be suspended, there is often a fee involved.\n\nD. Other expenses, while comparatively nominal, are nonetheless vital. These can include monthly insurance and home-maintenance fees. As Canadian provincial medical coverage does not apply to medical expenses incurred in the United States, snowbirds need to purchase adequate medical coverage on their own. A snowbird's home-maintenance costs usually include paying someone in Canada to shovel their driveway and periodically check on their property (required to keep up home-insurance coverage), forwarding mail, and so on.",
+      "note": "E. Not given in any of the above paragraphs."
+    },
+    {
+      "section_type": "questions",
+      "instruction_text": "Decide which paragraph, A to D, has the information given in each statement below. Select E if the information is not given in any of the paragraphs.",
+      "question_format": "dropdown",
+      "questions": [
+        {
+          "id": 1,
+          "text": "The United States is often chosen by Canadians as a winter travel destination.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": 2,
+          "text": "The highest cost for snowbirds is paying for a place to live in the United States.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": 3,
+          "text": "In general, Canadians start to prepare for a snowbird lifestyle in their 40s.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 4
+        },
+        {
+          "id": 4,
+          "text": "Canada has a special arrangement with the United States concerning temporary residence.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": 5,
+          "text": "Housing options in the United States can be called expensive overall.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 2
+        },
+        {
+          "id": 6,
+          "text": "When in Canada, most snowbirds reside in houses rather than apartments.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": 7,
+          "text": "The Canadian post office charges a fee to forward mail to the United States.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 3
+        },
+        {
+          "id": 8,
+          "text": "It is not unusual for retired Canadians to spend the winter in the United States.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 0
+        },
+        {
+          "id": 9,
+          "text": "The increasing strata fees may make being a snowbird less appealing nowadays.",
+          "options": [
+            "Paragraph A",
+            "Paragraph B",
+            "Paragraph C",
+            "Paragraph D",
+            "Not given (E)"
+          ],
+          "answer": 4
+        }
+      ]
+    }
+  ]
+}

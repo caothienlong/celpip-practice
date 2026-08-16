@@ -1,0 +1,138 @@
+{
+  "part": 4,
+  "title": "Reading for Viewpoints",
+  "type": "viewpoints",
+  "instructions": "Read the following article from a website and answer the questions.",
+  "sections": [
+    {
+      "section_type": "passage",
+      "title": "Website Article",
+      "content": "Online social media has become the most popular form of communication amongst students in North America. Students communicate online for as much as 8 hours a day. While the debate continues whether this is a milestone in communication, or a step-back in real human interaction, many are left wondering about the changes in social protocol.\n\nNick Thompson, a science teacher at Grayson Secondary School, recently received \"friend requests\" on his personal Facebook and Twitter pages from several students. Unsure how to proceed, Thompson addressed the issue in a staff meeting and found other teachers to be facing the same dilemma. Consequently, the school's staff are conferring about whether to implement a policy that prohibits educators connecting with their students online.\n\nAnnette Curtis, the school's principal, consulted two experts to facilitate a verdict. Gregory King, educational researcher at Bostwick College, maintains that online relationships with students increase the risk of teacher misconduct. \u201cThe surest way to prevent inappropriate conduct is to forbid casual contact on online platforms,\u201d King advises. \u201cStudent-teacher relationships after-hours is hardly a requisite for learning, and social media is simply a distraction.\u201d\n\nDespite such concerns, other experts contend that such restrictive policies are retrogressive and limit the potential for education outside the classroom. Marissa Lang, professor of instructional technology at Sherman Institute for Technology, argues for the positive contributions that social media can make. \u201cSchool is a limited geographic space,\u201d Lang explains. \u201cEducation, on the other hand, is boundless. Websites generate an important sense of communal learning that continues far beyond classroom walls, allowing students to collaborate with both peers and teachers.\u201d\n\nWhile there is always the risk of misconduct in any school situation, guidelines can prevent such issues. Lang advises that educators use a professional account that is altogether separate from their personal social network. Teachers should get permission from parents to proceed with online communications, and use privacy settings to protect their personal information. \"Using these protocols, along with monitoring what students post, will go a long way to preventing inappropriate behaviour while concurrently utilizing social media to enhance education,\" Lang says. \u201cWe live in an age of technology; why not use it to its best advantage?\u201d"
+    },
+    {
+      "section_type": "questions",
+      "instruction_text": "Using the drop-down menu, choose the best option according to the information given on the website.",
+      "question_format": "dropdown",
+      "questions": [
+        {
+          "id": 1,
+          "text": "Online social media",
+          "options": [
+            "decreased the amount of time students spent studying.",
+            "has diminished social interaction in the student population.",
+            "has become a popular theme in school debate activities.",
+            "has raised questions about acceptable social conduct."
+          ],
+          "answer": 3
+        },
+        {
+          "id": 2,
+          "text": "Teachers are",
+          "options": [
+            "concerned about the use of social media in the classrooms.",
+            "worried that social media may cross a professional boundary.",
+            "unwilling to befriend their students in social media.",
+            "confused by the proliferation of complex technological innovations."
+          ],
+          "answer": 1
+        },
+        {
+          "id": 3,
+          "text": "The school's principal",
+          "options": [
+            "has called on specialists to help advise on the teachers' conundrum.",
+            "has prohibited after-school interactions between teachers and students.",
+            "considers online social media to be a distraction that should be avoided.",
+            "will consider student-teacher interactions after-hours as misconduct."
+          ],
+          "answer": 0
+        },
+        {
+          "id": 4,
+          "text": "Both experts agree that teachers conduct should be restricted to",
+          "options": [
+            "interactions that have been given formal parental consent.",
+            "distributing and explaining educational material.",
+            "interactions occurring on school premises.",
+            "educational and counselling activities approved by the principal."
+          ],
+          "answer": 1
+        },
+        {
+          "id": 5,
+          "text": "Marissa Lang believes social media",
+          "options": [
+            "broadens educational avenues for learning.",
+            "makes students more socially aware.",
+            "encourages students to study more.",
+            "promotes technological education."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "section_type": "response_passage",
+      "title": "Website Comment",
+      "instruction_text": "The following is a comment by a visitor to the website page. Complete the comment by choosing the best option to fill in each blank.",
+      "content": "I think it is __DROPDOWN_6__ to have teachers connecting with students on social media. Email is about as far as it should go, and no further. Really, __DROPDOWN_7__ on social networks is no different to going into the students' living rooms after school. Certainly, I can see __DROPDOWN_8__ students online. For example, students could easily get help with assignments and teachers could post additional course material. But maybe the advantages come at an inappropriate price. For example, there are benefits to the teacher going into a student's living room and giving them a free lesson. It doesn't mean that __DROPDOWN_9__. By way of analogy, it would be nice to hang with my psychologist or my doctor online, but psychologists and doctors __DROPDOWN_10__ and so should teachers.",
+      "questions": [
+        {
+          "id": 6,
+          "text": "6.",
+          "options": [
+            "educationally sound",
+            "entirely inappropriate",
+            "an injustice",
+            "certainly ethical"
+          ],
+          "answer": 1
+        },
+        {
+          "id": 7,
+          "text": "7.",
+          "options": [
+            "teachers issuing online assignments",
+            "collaboration among students",
+            "teachers liaising with students",
+            "a restrictive educational forum"
+          ],
+          "answer": 2
+        },
+        {
+          "id": 8,
+          "text": "8.",
+          "options": [
+            "benefits from connecting with",
+            "severe risks being created for",
+            "social inequalities emerging with",
+            "possibilities for corruption of"
+          ],
+          "answer": 0
+        },
+        {
+          "id": 9,
+          "text": "9.",
+          "options": [
+            "teachers are acting inappropriately",
+            "it's an educational opportunity",
+            "it's a sensible thing to do",
+            "students require additional tuition"
+          ],
+          "answer": 1
+        },
+        {
+          "id": 10,
+          "text": "10.",
+          "options": [
+            "socialize with their clients",
+            "always charge for services",
+            "fraternize with clients",
+            "set limits to their practice"
+          ],
+          "answer": 3
+        }
+      ]
+    }
+  ]
+}

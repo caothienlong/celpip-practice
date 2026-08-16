@@ -1,0 +1,111 @@
+{
+  "part": 2,
+  "title": "Reading to Apply a Diagram",
+  "type": "diagram",
+  "instructions": "Read the following email message about the diagram. Complete the email by filling in the blanks. Select the best choice for each blank from the drop-down menu.",
+  "sections": [
+    {
+      "section_type": "diagram_email",
+      "diagram_image": "part2_diagram.png",
+      "email_title": "Email Message",
+      "content": "To: <jjohn@worldmail.com>\nFrom: <gjenson@worldmail.com>\nSubject: Cooking Classes\n\nHi Johanna,\n\nHere's a link to the info on those classes by the chef who's just been to __DROPDOWN_1__. I thought it would be fun if we took a class together. If it doesn't matter to you which one, maybe we should just pick __DROPDOWN_2__ because we both love cooking with nuts! Of course, I could take the meat curry class while you take the vegetarian version, although the scheduling of these two classes makes me wonder if Chef Lee is actually __DROPDOWN_3__. In any case, if we went with this plan on February 11th, your class and mine would end __DROPDOWN_4__. If we wanted something earlier in the year, though, there's the __DROPDOWN_5__ cooking class which starts a week or two earlier than the others.\n\nOver to you,\n\nGina",
+      "questions": [
+        {
+          "id": 1,
+          "text": "1.",
+          "options": [
+            "Morocco",
+            "Mexico",
+            "Spain",
+            "India"
+          ],
+          "answer": 0
+        },
+        {
+          "id": 2,
+          "text": "2.",
+          "options": [
+            "Vegetarian Indian Cuisine",
+            "Authentic Indian Cuisine",
+            "Delights of Morocco",
+            "Spanish Cuisine"
+          ],
+          "answer": 2
+        },
+        {
+          "id": 3,
+          "text": "3.",
+          "options": [
+            "going to end the class on time",
+            "planning to cancel April 14th",
+            "using quality ingredients",
+            "teaching both of them"
+          ],
+          "answer": 3
+        },
+        {
+          "id": 4,
+          "text": "4.",
+          "options": [
+            "in a delicious full course meal",
+            "at pretty much the same time",
+            "up costing us the same amount",
+            "within half an hour of each other"
+          ],
+          "answer": 1
+        },
+        {
+          "id": 5,
+          "text": "5.",
+          "options": [
+            "Moroccan",
+            "Indian",
+            "Spanish",
+            "Vegetarian"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "section_type": "questions",
+      "instruction_text": "Using the drop-down menu, choose the best option.",
+      "question_format": "dropdown",
+      "questions": [
+        {
+          "id": 6,
+          "text": "Gina seeks Johanna's",
+          "options": [
+            "assistance.",
+            "permission.",
+            "advice.",
+            "input."
+          ],
+          "answer": 3
+        },
+        {
+          "id": 7,
+          "text": "The overall goal of the message is to",
+          "options": [
+            "communicate a decision.",
+            "schedule an appointment.",
+            "discuss a possibility.",
+            "express a preference."
+          ],
+          "answer": 2
+        },
+        {
+          "id": 8,
+          "text": "Gina appears to be",
+          "options": [
+            "serious.",
+            "demanding.",
+            "interested.",
+            "reluctant."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "part": 1,
+  "title": "Reading Correspondence",
+  "type": "correspondence",
+  "instructions": "Read the following message and answer the questions.",
+  "sections": [
+    {
+      "section_type": "passage",
+      "title": "Letter from Ed Hooper",
+      "content": "Dear Mr. Stevens,\n\nI am writing in response to your article that appeared in the April 22nd edition of the Vancouver Sun. In your article, you suggested that people do not take public transit to get to work because of infrequent service. You used the example of how, recently, you had to wait 25 minutes for a bus to the downtown area. As a transit operator, I can assure you that incidents such as yours are rarely the fault of the bus service. Perhaps the focus of your frustration should be directed to city planning officials and residents' commuting habits.\n\nBuses depart from their first station at a particular time, and the schedule of stops along the route is approximately calculated to be correct. However, various factors can interfere with the schedule. The bus may be delayed because of exceptionally heavy roadway congestion or accidents.\n\nI have been working for the Regional Transit System for 10 years. When I first started, there were not enough buses operating to meet commuter needs. However, things have improved greatly in the past few years. They have increased the number of buses and the frequency of service. As well, they have introduced new bus routes from several Vancouver suburbs into the downtown core. During peak hours (Monday to Friday from 7:30 a.m. to 9:30 a.m. and 4:30 p.m. to 7:00 p.m.), we double the number of buses in operation. In fact, in Greater Vancouver, the typical waiting time for a bus commuter during peak hours now averages 4 to 8 minutes, much lower than other cities such as Calgary and Edmonton.\n\nI assure you that the main problem in public transit today is that we are severely outnumbered by single-passengers' privately-owned vehicles. Despite incentives to encourage public transport, such as affordable prices and free parking lots at the stations, the number of cars on the road suggests the public still finds it more convenient to drive to work. However, if they considered the financial costs of driving, as well as the effect of car exhaust on the environment, they would find that public transit offers a practical and worthwhile alternative, not to mention that it would allow you to arrive to work on time.\n\nSincerely,\nEd Hooper"
+    },
+    {
+      "section_type": "questions",
+      "instruction_text": "Questions 1-6: Choose the best option according to the information given in the message.",
+      "question_format": "dropdown",
+      "questions": [
+        {
+          "id": 1,
+          "text": "Mr. Stevens' opinion was based on",
+          "options": [
+            "expert opinions.",
+            "a personal experience.",
+            "public interviews.",
+            "a city planning study."
+          ],
+          "answer": 1
+        },
+        {
+          "id": 2,
+          "text": "Mr. Stevens received this letter because he",
+          "options": [
+            "wrote an article for a local paper.",
+            "works in the city planning department.",
+            "wrote a letter of complaint to Mr. Hooper.",
+            "is one of the city's transit system experts."
+          ],
+          "answer": 0
+        },
+        {
+          "id": 3,
+          "text": "Ed Hooper believes late buses are caused by",
+          "options": [
+            "too much traffic.",
+            "mistakes in bus schedules.",
+            "bad route planning.",
+            "poorly trained bus drivers."
+          ],
+          "answer": 0
+        },
+        {
+          "id": 4,
+          "text": "According to Ed, transit services",
+          "options": [
+            "improved only in suburban areas.",
+            "are learning from other cities.",
+            "are less popular than private cars.",
+            "need more routes to the downtown core."
+          ],
+          "answer": 2
+        },
+        {
+          "id": 5,
+          "text": "Mr. Hooper thinks public transport is better because",
+          "options": [
+            "it is safer than driving in the winter.",
+            "buses connect the city with the countryside.",
+            "it's more environmentally friendly.",
+            "the number of commuters has increased greatly."
+          ],
+          "answer": 2
+        },
+        {
+          "id": 6,
+          "text": "How does Regional Transit Services try to keep buses on time?",
+          "options": [
+            "reducing the number of bus stops on the route",
+            "making sure buses start the route on time",
+            "reducing the number of cars on the road",
+            "improving the transit service computer systems"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "section_type": "response_passage",
+      "title": "Response Message",
+      "instruction_text": "Questions 7-11: Complete the response by filling in the blanks.",
+      "content": "I completely agree with Mr. Hooper that bus drivers and other transit workers __DROPDOWN_7__. I also agree that bus services __DROPDOWN_8__ at least in some places. However, Mr. Hooper needs to appreciate this problem from the passenger's point of view. Although it is true that there are a lot more __DROPDOWN_9__ now, there are a lot more people, too. Sometimes I can't even get on because it is full. It's nice to see recent improvements such as __DROPDOWN_10__. However, more needs to be done, as in some areas, service still needs improvement.\n\nI don't blame the bus drivers, but the Regional Transit System is unreliable. Although I agree with Mr. Hooper that taking a bus may be __DROPDOWN_11__ than driving, I think that many people likely prefer comfort. Driving might be the only option.",
+      "questions": [
+        {
+          "id": 7,
+          "text": "7.",
+          "options": [
+            "should take charge",
+            "are often unreliable",
+            "show great promise",
+            "aim to be on time"
+          ],
+          "answer": 3
+        },
+        {
+          "id": 8,
+          "text": "8.",
+          "options": [
+            "have deteriorated",
+            "are inconvenient",
+            "have gotten better",
+            "are too slow"
+          ],
+          "answer": 2
+        },
+        {
+          "id": 9,
+          "text": "9.",
+          "options": [
+            "roads",
+            "buses",
+            "accidents",
+            "trains"
+          ],
+          "answer": 1
+        },
+        {
+          "id": 10,
+          "text": "10.",
+          "options": [
+            "bigger buses",
+            "discounted bus tickets",
+            "car pool programs",
+            "expanded services"
+          ],
+          "answer": 3
+        },
+        {
+          "id": 11,
+          "text": "11.",
+          "options": [
+            "much more interesting",
+            "less time consuming",
+            "far less costly",
+            "much more convenient"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
