@@ -2,113 +2,29 @@
 
 ## 📊 Current Status
 
-### ✅ Test 1: Complete (Reading + Listening)
+Tests 1-10 are complete for both Reading and Listening. Every test follows the same
+shape, so the part breakdown below applies to all of them.
 
-**Reading:**
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
+**Reading** — 38 questions, 57 minutes total
+| Part | Title | Questions | Time |
+|------|-------|-----------|------|
+| 1 | Reading Correspondence | 11 | 16.5 min |
+| 2 | Reading to Apply a Diagram | 8 | 12 min |
+| 3 | Reading for Information | 9 | 13.5 min |
+| 4 | Reading for Viewpoints | 10 | 15 min |
 
-**Listening:** 🆕
-- ✅ Part 1: Listening to Problem Solving (8 questions, 3 sub-parts, sequential flow, 1 question at a time, 30s timer, image-based Q4 support)
-- ✅ Part 2: Daily Life Conversation (5 questions, sequential flow, 1 question at a time, 30s timer)
-- ✅ Part 3: Listening for Information (6 questions, sequential flow, 1 question at a time, 30s timer)
-- ✅ Part 4: Listening to a News Item (5 questions, inline dropdown selects, skip-to-questions button)
-- ✅ Part 5: Listening to a Discussion (8 questions, video, inline dropdown selects, skip-to-questions button)
-- ✅ Part 6: Listening for Viewpoints (6 questions, inline dropdown selects, skip-to-questions button)
+**Listening** — 38 questions
+| Part | Title | Questions | Media | UI |
+|------|-------|-----------|-------|-----|
+| 1 | Listening to Problem Solving | 8 | audio | 3 sub-parts, one question at a time, 30s timer |
+| 2 | Daily Life Conversation | 5 | audio | one question at a time, 30s timer |
+| 3 | Listening for Information | 6 | audio | one question at a time, 30s timer |
+| 4 | Listening to a News Item | 5 | audio | inline dropdowns, skip-to-questions |
+| 5 | Listening to a Discussion | 8 | **video** | inline dropdowns, skip-to-questions |
+| 6 | Listening for Viewpoints | 6 | audio | inline dropdowns, skip-to-questions |
 
-**Status:** Fully functional — Reading (OCR content) + Listening (sample content)
-
----
-
-### ✅ Test 2: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 3: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 4: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 5: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 6: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 7: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 8: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 9: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
-
----
-
-### ✅ Test 10: Complete
-- ✅ Part 1: Reading Correspondence (11 questions, 16.5 min)
-- ✅ Part 2: Reading to Apply a Diagram (8 questions, 12 min)
-- ✅ Part 3: Reading for Information (9 questions, 13.5 min)
-- ✅ Part 4: Reading for Viewpoints (10 questions, 15 min)
-
-**Status:** Fully functional with real content from OCR
+Reading content came from OCR of the practice books; listening content was parsed
+from the SET 1-5 question and transcript PDFs, with media hosted on Cloudinary.
 
 ---
 
@@ -130,19 +46,22 @@
 
 **Reading Total:** 40/40 parts complete (100%)
 
-### Listening 🆕
+### Listening
 | Test | Parts Complete | Status | Progress |
 |------|----------------|--------|----------|
-| Test 1 | 6/6 | ✅ Complete | ████████████ 100% |
-| Test 2-10 | 0/6 | 🚧 Pending | ░░░░░░░░░░░░ 0% |
+| Test 1-10 | 6/6 each | ✅ Complete (JSON + audio/video) | ████████████ 100% |
 
-**Listening Total:** 6/60 parts complete (10%)
+**Listening Total:** 60/60 parts complete (100%)
 
 ### Overall
 - **Reading:** 40/40 parts (380 questions) ✅
-- **Listening:** 6/60 parts (33 questions) 🆕
+- **Listening:** 60/60 parts (380 questions) ✅
 - **Writing:** Not started
 - **Speaking:** Not started
+
+### Tests 11-20
+Source material is in `pdftotext/` (`READING 6-10.pdf`, `LISTENING 6-10.pdf`).
+No JSON parsed yet. Listening transcripts are only available for tests 11 and 20.
 
 ---
 
@@ -150,85 +69,26 @@
 
 ```
 data/
-├── test_1/          ✅ Complete (Reading + Listening)
+├── test_1/ … test_10/       ✅ Complete
 │   ├── reading/
-│   │   ├── part1.json  ✅ Complete
-│   │   ├── part2.json  ✅ Complete
-│   │   ├── part3.json  ✅ Complete
-│   │   └── part4.json  ✅ Complete
-│   └── listening/      🆕
-│       ├── part1.json  ✅ Problem Solving (5 questions, audio)
-│       ├── part2.json  ✅ Daily Life Conversation (5 questions, audio)
-│       ├── part3.json  ✅ Listening for Information (5 questions, audio)
-│       ├── part4.json  ✅ News Item (6 questions, audio)
-│       ├── part5.json  ✅ Discussion (6 questions, video)
-│       └── part6.json  ✅ Viewpoints (6 questions, audio)
+│   │   ├── part1.json       Reading Correspondence      (11 questions)
+│   │   ├── part2.json       Reading to Apply a Diagram   (8 questions)
+│   │   ├── part3.json       Reading for Information      (9 questions)
+│   │   └── part4.json       Reading for Viewpoints      (10 questions)
+│   └── listening/
+│       ├── part1.json       Problem Solving              (8 questions, audio, 3 sub-parts)
+│       ├── part2.json       Daily Life Conversation      (5 questions, audio)
+│       ├── part3.json       Listening for Information    (6 questions, audio)
+│       ├── part4.json       News Item                    (5 questions, audio)
+│       ├── part5.json       Discussion                   (8 questions, VIDEO)
+│       └── part6.json       Viewpoints                   (6 questions, audio)
 │
-├── test_2/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_3/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_4/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_5/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_6/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_7/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_8/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-├── test_9/          ✅ Complete (100%)
-│   └── reading/
-│       ├── part1.json  ✅ Complete
-│       ├── part2.json  ✅ Complete
-│       ├── part3.json  ✅ Complete
-│       └── part4.json  ✅ Complete
-│
-└── test_10/         ✅ Complete (100%)
-    └── reading/
-        ├── part1.json  ✅ Complete
-        ├── part2.json  ✅ Complete
-        ├── part3.json  ✅ Complete
-        └── part4.json  ✅ Complete
+└── test_11/ … test_20/      ⬜ Not started
 ```
 
----
+Every test has an identical shape, so the per-part question counts above hold for
+all tests. Diagram images live in `static/images/test_N/reading/part2_diagram.png`;
+listening audio and video are hosted on Cloudinary under `celpip/test_N/listening/`.
 
 ## 📚 Documentation
 
@@ -240,18 +100,21 @@ data/
 
 ## 🔧 Useful Commands
 
-### Validate all JSON files:
+### Validate all test data:
 ```bash
-for file in data/test_*/reading/*.json; do
-    echo "Checking $file..."
-    python -m json.tool "$file" > /dev/null && echo "✓" || echo "✗"
-done
+# Structure, question counts, answer indices, dropdowns, diagram images
+python scripts/validate_test_data.py
+
+# Also confirm every listening audio/video URL is reachable
+python scripts/validate_test_data.py --check-media
+
+# A single test, failing on unfinished content too
+python scripts/validate_test_data.py 11 --strict
 ```
 
-### Count total questions:
+### Scaffold a new test:
 ```bash
-# Count questions in a test
-python scripts/count_questions.py 2
+python scripts/create_test_template.py 11-20
 ```
 
 ---
@@ -259,19 +122,20 @@ python scripts/count_questions.py 2
 ## 🎊 Status Summary
 
 We now have:
-- ✅ 10 complete Reading tests (40 parts, ~380 questions)
-- ✅ 1 complete Listening test (6 parts, 33 questions) 🆕
-- ✅ Sequential state machine (passage → 1 question at a time → next passage) 🆕
-- ✅ Play-once audio, per-question timer, Practice + Test Mode for Listening 🆕
-- ✅ Question-specific images, "Skip to Questions" on all parts, Cloudinary audio 🆕
-- ✅ Professional practice platform
-- ✅ Ready for production use
+- ✅ 10 complete Reading tests (40 parts, 380 questions)
+- ✅ 10 complete Listening tests (60 parts, 380 questions)
+- ✅ Sequential state machine (passage → 1 question at a time → next passage)
+- ✅ Play-once audio, per-question timer, Practice + Test Mode for Listening
+- ✅ Question-specific images, "Skip to Questions" on all parts, Cloudinary audio
+- ⬜ Tests 11-20 (source material available, not yet parsed)
+- ⬜ Writing and Speaking modules
 
 ---
 
----
+## 📝 Test Content Notes
 
-## 📝 Test Completion Details
+Topic summaries for every Listening test are in `docs/ADDING_LISTENING_TESTS.md`.
+Reading topic notes so far:
 
 ### Test 1 - Complete ✅
 
@@ -297,5 +161,5 @@ We now have:
 
 ---
 
-Last updated: March 16, 2026
+Last updated: August 16, 2026
 

@@ -41,8 +41,9 @@ Thumbs.db
 # Node modules
 node_modules/
 
-# PDF source files (large files)
+# PDF / Word source files (large, copyrighted practice-book material)
 *.pdf
+*.docx
 
 # User results data (organized by user folder)
 users/

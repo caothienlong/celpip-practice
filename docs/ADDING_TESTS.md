@@ -1,22 +1,43 @@
 # Adding Test Content Guide
 
-## 📋 Tests 2-5 Templates Created
+## 📋 Status
 
-Template files have been created for Tests 2-5. Now you need to fill in the actual content from your PDFs.
+Tests 1–10 are complete. Source material for tests 11–20 is in
+`pdftotext/READING 6-10.pdf` (gitignored — large and copyrighted).
+
+Adding a test needs no code changes: `data/test_N/` directories are auto-discovered
+at request time, so a test appears on the home page as soon as its JSON exists.
+
+## 🛠 Tooling
+
+```bash
+# Scaffold the 4 reading part files (never overwrites existing files)
+python scripts/create_test_template.py 11-20 --skill reading
+
+# Validate structure, question counts, answer indices, dropdowns and diagram images
+python scripts/validate_test_data.py 11-20 --skill reading
+
+# Require finished content too (no TODO placeholders left)
+python scripts/validate_test_data.py 11-20 --skill reading --strict
+```
+
+The validator catches the failure modes that are invisible in the browser —
+out-of-range `answer` indices, `__DROPDOWN_N__` placeholders with no matching
+question (and questions with no placeholder), wrong question counts, and missing
+`part2_diagram.png` files.
 
 ## 📁 Structure
 
 ```
 data/
-├── test_2/
+├── test_11/
 │   └── reading/
-│       ├── part1.json  ← Fill in content
-│       ├── part2.json  ← Fill in content
-│       ├── part3.json  ← Fill in content
-│       └── part4.json  ← Fill in content
-├── test_3/
-├── test_4/
-└── test_5/
+│       ├── part1.json  ← 11 questions
+│       ├── part2.json  ← 8 questions
+│       ├── part3.json  ← 9 questions
+│       └── part4.json  ← 10 questions
+├── test_12/
+└── ...
 ```
 
 ## ✏️ How to Fill In Content
@@ -157,31 +178,14 @@ done
 
 ## 📊 Progress Tracker
 
-Mark tests as you complete them:
+- [x] **Tests 1–10** — Complete (40 parts, 380 questions)
+- [ ] **Tests 11–20** — Source in `pdftotext/READING 6-10.pdf`; not yet parsed
 
-- [ ] **Test 2**
-  - [ ] Part 1: Reading Correspondence
-  - [ ] Part 2: Reading to Apply a Diagram
-  - [ ] Part 3: Reading for Information
-  - [ ] Part 4: Reading for Viewpoints
-  
-- [ ] **Test 3**
-  - [ ] Part 1: Reading Correspondence
-  - [ ] Part 2: Reading to Apply a Diagram
-  - [ ] Part 3: Reading for Information
-  - [ ] Part 4: Reading for Viewpoints
-  
-- [ ] **Test 4**
-  - [ ] Part 1: Reading Correspondence
-  - [ ] Part 2: Reading to Apply a Diagram
-  - [ ] Part 3: Reading for Information
-  - [ ] Part 4: Reading for Viewpoints
-  
-- [ ] **Test 5**
-  - [ ] Part 1: Reading Correspondence
-  - [ ] Part 2: Reading to Apply a Diagram
-  - [ ] Part 3: Reading for Information
-  - [ ] Part 4: Reading for Viewpoints
+Rather than maintaining checkboxes by hand, ask the validator:
+
+```bash
+python scripts/validate_test_data.py --skill reading --strict
+```
 
 ## 🎯 Tips
 
@@ -220,22 +224,23 @@ Mark tests as you complete them:
 
 ## 🚀 After Filling In
 
-1. **Validate JSON**:
+1. **Validate**:
    ```bash
-   python -m json.tool data/test_2/reading/part1.json
+   python scripts/validate_test_data.py 11 --skill reading --strict
    ```
 
 2. **Test in browser**:
    ```bash
    python app.py
-   # Visit http://localhost:5000
+   # Visit the URL printed on startup
    ```
 
-3. **Commit changes**:
+3. **Commit on a feature branch** (never straight to `main`):
    ```bash
-   git add data/test_2/
-   git commit -m "Add: Test 2 Reading content"
-   git push
+   git checkout -b feature/reading-test-11
+   git add data/test_11/ static/images/test_11/
+   git commit -m "feat: Add Test 11 Reading content"
+   git push origin feature/reading-test-11
    ```
 
 ## 🆘 Common Issues
@@ -277,5 +282,5 @@ Once you've filled in all content:
 4. Tests work in browser
 5. Committed and pushed to GitHub
 
-Then you'll have 5 complete Reading tests with 20 parts total! 🎊
+Completing tests 11–20 brings Reading to 20 tests / 80 parts / 760 questions.
 

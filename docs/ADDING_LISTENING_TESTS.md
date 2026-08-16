@@ -6,10 +6,40 @@ This guide explains how to parse the **LISTENING SET 1-5 PDF** and **TRANSCRIPT 
 
 ### Source Files
 
-| File | Contents | Location |
-|------|----------|----------|
-| **Questions PDF** | Questions, options, answer keys, instructions | `pdftotext/LISTENING SET 1-5.pdf` (311 pages) |
-| **Transcript PDF** | Full conversation/passage transcripts | `pdftotext/TRANSCRIPT 1-5 - Celpip Listening.pdf` (74 pages) |
+| File | Contents | Covers |
+|------|----------|--------|
+| `pdftotext/LISTENING SET 1-5.pdf` | Questions, options, answer keys, instructions (311 pages) | Tests 1–10 |
+| `pdftotext/TRANSCRIPT 1-5 - Celpip Listening.pdf` | Full transcripts (74 pages) | Tests 1–10 |
+| `pdftotext/LISTENING 6-10.pdf` | Questions, options, answer keys | Tests 11–20 |
+| `pdftotext/Listening 11 - Transcript.docx` | Transcript | Test 11 only |
+| `pdftotext/Listening 20 - Transcript.docx` | Transcript | Test 20 only |
+
+Source files are gitignored — they are large and copyrighted. Transcripts for
+tests 12–19 are not yet available, so those tests can be built with questions and
+answer keys while leaving `transcript` empty until the source arrives.
+
+### Tooling
+
+Scaffold empty part files, then validate as you fill them in:
+
+```bash
+# Create the 6 listening part files for tests 11-20 (never overwrites existing files)
+python scripts/create_test_template.py 11-20 --skill listening
+
+# Same, but pre-fill the Cloudinary URLs following the naming convention below
+python scripts/create_test_template.py 11-20 --skill listening --media-urls
+
+# Part 1's sub-part split varies by test (default 2,3,3)
+python scripts/create_test_template.py 11 --skill listening --part1-split 3,3,2
+
+# Check structure, question counts, answer indices and media reachability
+python scripts/validate_test_data.py 11-20 --skill listening
+python scripts/validate_test_data.py 11-20 --skill listening --check-media
+```
+
+`validate_test_data.py` reports TODO placeholders and missing media as warnings and
+structural problems as errors, exiting non-zero on any error. Use `--strict` to fail
+on warnings too, which is the check for "this test is genuinely finished".
 
 ### How the PDFs Are Organized
 
@@ -48,6 +78,19 @@ SET 5 (pages 251–311) → Test 9 + Test 10
 | SET 3 | Test 5 | Test 6 | `data/test_5/`, `data/test_6/` |
 | SET 4 | Test 7 | Test 8 | `data/test_7/`, `data/test_8/` |
 | SET 5 | Test 9 | Test 10 | `data/test_9/`, `data/test_10/` |
+
+The same two-tests-per-SET rule extends to `LISTENING 6-10.pdf`, giving tests 11–20:
+
+| SET | Practice Test 1 | Practice Test 2 |
+|-----|----------------|----------------|
+| SET 6 | Test 11 | Test 12 |
+| SET 7 | Test 13 | Test 14 |
+| SET 8 | Test 15 | Test 16 |
+| SET 9 | Test 17 | Test 18 |
+| SET 10 | Test 19 | Test 20 |
+
+> Line/page boundaries for SETs 6–10 still need to be measured the same way as the
+> table below before parsing begins.
 
 ### SET Boundaries in Questions PDF (Line Numbers)
 
@@ -630,35 +673,35 @@ Full file list per test:
 
 ## Content Summary: All Tests
 
-### SET 1 (Tests 1–2) — Has audio/video assets
+### SET 1 (Tests 1–2)
 
 | Test | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
 |------|--------|--------|--------|--------|--------|--------|
 | 1 | Health club | Restaurant servers | Art supply store | Family camping trip | Company anniversary | School uniforms |
 | 2 | Norgus hat / outdoor store | Volunteering | New employee orientation | Cooper College courses | Vacation policy | Free trade (CFTA) |
 
-### SET 2 (Tests 3–4) — JSON only, no audio yet
+### SET 2 (Tests 3–4)
 
 | Test | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
 |------|--------|--------|--------|--------|--------|--------|
 | 3 | Veterinary clinic (cat Tiger) | Thrift store donation | Renting apartment | Stolen wallet (GPS) | Parking lot aphids | E-textbooks |
 | 4 | Shirt shopping/exchange | Weekend activities | Workplace massage | Lost engagement ring | Montreal trip | Urban chicken bylaws |
 
-### SET 3 (Tests 5–6) — JSON only, no audio yet
+### SET 3 (Tests 5–6)
 
 | Test | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
 |------|--------|--------|--------|--------|--------|--------|
 | 5 | University course registration | Bus stop conversation | Wedding catering | Hikers lost on mountain | Hostile workplace lecture | Traffic congestion |
 | 6 | Eyeglass store | Top Employee Award | Wedding photographer | Billboard protest | Writing skills tutors | Working from home |
 
-### SET 4 (Tests 7–8) — JSON only, no audio yet
+### SET 4 (Tests 7–8)
 
 | Test | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
 |------|--------|--------|--------|--------|--------|--------|
 | 7 | Rented house heating | CableTron appointment | Student music club | Raccoons news | Hospital gift shop | Buying vs leasing cars |
 | 8 | Pharmacy eye drops | Printer return | Tree removal/landscaping | Yard sale book | Weekend shift scheduling | Green bins composting |
 
-### SET 5 (Tests 9–10) — JSON only, no audio yet
+### SET 5 (Tests 9–10)
 
 | Test | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
 |------|--------|--------|--------|--------|--------|--------|
@@ -669,16 +712,14 @@ Full file list per test:
 
 ## Progress Tracker
 
-- [x] **Test 1** — Complete (JSON + audio/video)
-- [x] **Test 2** — Complete (JSON + audio/video)
-- [x] **Test 3** — JSON complete, needs audio/video
-- [x] **Test 4** — JSON complete, needs audio/video
-- [x] **Test 5** — JSON complete, needs audio/video
-- [x] **Test 6** — JSON complete, needs audio/video
-- [x] **Test 7** — JSON complete, needs audio/video
-- [x] **Test 8** — JSON complete, needs audio/video
-- [x] **Test 9** — JSON complete, needs audio/video
-- [x] **Test 10** — JSON complete, needs audio/video
+- [x] **Tests 1–10** — Complete (JSON + audio/video on Cloudinary)
+- [ ] **Tests 11–20** — Source material in `pdftotext/LISTENING 6-10.pdf`; not yet parsed
+
+Verify media is actually reachable rather than trusting this table:
+
+```bash
+python scripts/validate_test_data.py 1-10 --skill listening --check-media
+```
 
 ### Items Needing Manual Verification
 
