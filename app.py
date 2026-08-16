@@ -1502,9 +1502,10 @@ if __name__ == '__main__':
     import sys
     
     # Get host and port from environment variables or command line
-    # Default to localhost only for security
+    # Default to localhost only for security.
+    # Port 5050 by default — macOS AirPlay Receiver holds port 5000.
     host = os.environ.get('FLASK_HOST', '127.0.0.1')
-    port = int(os.environ.get('FLASK_PORT', 5000))
+    port = int(os.environ.get('FLASK_PORT', 5050))
     
     # Check for command line arguments
     if '--host' in sys.argv:
