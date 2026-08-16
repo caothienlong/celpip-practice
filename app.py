@@ -590,6 +590,7 @@ def prepare_test_data(test_data, skill, part_num, require_answers=False):
         
         if passage_section:
             processed['passage'] = passage_section['content']
+            processed['passage_title'] = passage_section.get('title', 'Message')
         
         if questions_section:
             processed['questions_1_6_html'] = data_loader.build_question_dropdown_html(
@@ -602,6 +603,7 @@ def prepare_test_data(test_data, skill, part_num, require_answers=False):
                 response_section['content'],
                 response_section['questions']
             )
+            processed['response_title'] = response_section.get('title', 'Response Message')
             processed['section_divider_text'] = response_section.get('instruction_text', '')
     
     elif test_data['type'] == 'diagram':
@@ -771,6 +773,7 @@ def prepare_answer_key_data(test_data, skill, part_num):
         
         if passage_section:
             processed['passage'] = passage_section['content']
+            processed['passage_title'] = passage_section.get('title', 'Message')
         
         processed['questions_1_6'] = []
         processed['questions_7_11'] = []

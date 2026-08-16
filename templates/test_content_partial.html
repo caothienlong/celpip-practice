@@ -101,7 +101,7 @@
 <div class="content-grid">
     <!-- Left Panel: Passage Only -->
     <div class="content-panel">
-        <h3>📧 Message from Greg</h3>
+        <h3>📧 {{ section.passage_title or 'Message' }}</h3>
         <div class="passage">{{ section.passage }}</div>
     </div>
     
@@ -120,7 +120,7 @@
         </div>
         
         <div style="margin-top: 15px;">
-            <h3 style="margin-bottom: 15px; font-size: 1em;">💬 Response Message</h3>
+            <h3 style="margin-bottom: 15px; font-size: 1em;">💬 {{ section.response_title or 'Response Message' }}</h3>
             <div class="passage">
                 <form id="testForm2">
                     {{ section.response_passage | safe }}
