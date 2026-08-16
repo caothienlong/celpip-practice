@@ -10,6 +10,32 @@ at request time, so a test appears on the home page as soon as its JSON exists.
 
 ## 🛠 Tooling
 
+Map the source book first — page boundaries per test and part, plus an answer-key
+audit:
+
+```bash
+python scripts/map_source_pdf.py "pdftotext/READING 6-10.pdf" --first-test 11
+```
+
+`READING 6-10.pdf` has a text layer (no OCR needed) and complete answer keys for
+all 40 parts. Measured part start pages:
+
+| Test | SET | P1 | P2 | P3 | P4 |
+|------|-----|----|----|----|----|
+| 11 | 6 | 1 | 7 | 12 | 15 |
+| 12 | 6 | 20 | 26 | 31 | 34 |
+| 13 | 7 | 40 | 46 | 51 | 55 |
+| 14 | 7 | 60 | 66 | 71 | 73 |
+| 15 | 8 | 78 | 84 | 89 | 91 |
+| 16 | 8 | 96 | 102 | 106 | 109 |
+| 17 | 9 | 116 | 122 | 127 | 129 |
+| 18 | 9 | 134 | 140 | 144 | 147 |
+| 19 | 10 | 153 | 159 | 163 | 166 |
+| 20 | 10 | 171 | 177 | 181 | 184 |
+
+Part 2's diagram lives on the part's first page or two, which is where to crop
+`part2_diagram.png` from.
+
 ```bash
 # Scaffold the 4 reading part files (never overwrites existing files)
 python scripts/create_test_template.py 11-20 --skill reading

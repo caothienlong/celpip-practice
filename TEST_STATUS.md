@@ -61,7 +61,15 @@ from the SET 1-5 question and transcript PDFs, with media hosted on Cloudinary.
 
 ### Tests 11-20
 Source material is in `pdftotext/` (`READING 6-10.pdf`, `LISTENING 6-10.pdf`).
-No JSON parsed yet. Listening transcripts are only available for tests 11 and 20.
+No JSON parsed yet.
+
+Both books have a text layer (no OCR needed) and follow the same two-tests-per-SET
+layout as SETs 1-5, so SET 6 → tests 11-12 through SET 10 → tests 19-20. The
+listening book embeds its own transcripts. Answer keys are complete except for
+test 11 Part 5 Q1. Run `scripts/map_source_pdf.py` for the page boundary map.
+
+The open dependency is listening media: tests 11-20 need 270 audio/video files
+(27 per test) uploaded to Cloudinary. Reading has no media dependency.
 
 ---
 

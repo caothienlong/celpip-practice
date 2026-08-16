@@ -10,17 +10,35 @@ This guide explains how to parse the **LISTENING SET 1-5 PDF** and **TRANSCRIPT 
 |------|----------|--------|
 | `pdftotext/LISTENING SET 1-5.pdf` | Questions, options, answer keys, instructions (311 pages) | Tests 1–10 |
 | `pdftotext/TRANSCRIPT 1-5 - Celpip Listening.pdf` | Full transcripts (74 pages) | Tests 1–10 |
-| `pdftotext/LISTENING 6-10.pdf` | Questions, options, answer keys | Tests 11–20 |
-| `pdftotext/Listening 11 - Transcript.docx` | Transcript | Test 11 only |
-| `pdftotext/Listening 20 - Transcript.docx` | Transcript | Test 20 only |
+| `pdftotext/LISTENING 6-10.pdf` | Questions, options, answer keys **and transcripts** | Tests 11–20 |
+| `pdftotext/Listening 11 - Transcript.docx` | Transcript (duplicate) | Test 11 |
+| `pdftotext/Listening 20 - Transcript.docx` | Transcript (duplicate) | Test 20 |
 
-Source files are gitignored — they are large and copyrighted. Transcripts for
-tests 12–19 are not yet available, so those tests can be built with questions and
-answer keys while leaving `transcript` empty until the source arrives.
+Source files are gitignored — they are large and copyrighted.
+
+`LISTENING 6-10.pdf` is self-contained: unlike the SET 1–5 book, it embeds a
+`TRANSCRIPT` section after each SET covering both of that SET's tests. No separate
+transcript PDF is needed, and the two `.docx` files are redundant copies for tests
+11 and 20.
+
+Both new books have a real text layer, so `pdftotext` extracts them directly — no
+OCR step (the SET 1–5 reading content required tesseract).
 
 ### Tooling
 
-Scaffold empty part files, then validate as you fill them in:
+Start by mapping the source book — this prints the page where every test and part
+begins, where each transcript starts, and audits answer-key completeness:
+
+```bash
+python scripts/map_source_pdf.py "pdftotext/LISTENING 6-10.pdf" --first-test 11
+```
+
+Use its output instead of hand-measured page tables. It also reports two source
+quirks that silently corrupt answer keys if missed: parts whose answer key is
+absent, and answer key blocks whose printed part label contradicts the page they
+appear on (attribute keys by page, never by the printed label).
+
+Then scaffold empty part files and validate as you fill them in:
 
 ```bash
 # Create the 6 listening part files for tests 11-20 (never overwrites existing files)
@@ -89,8 +107,25 @@ The same two-tests-per-SET rule extends to `LISTENING 6-10.pdf`, giving tests 11
 | SET 9 | Test 17 | Test 18 |
 | SET 10 | Test 19 | Test 20 |
 
-> Line/page boundaries for SETs 6–10 still need to be measured the same way as the
-> table below before parsing begins.
+Measured page boundaries in `LISTENING 6-10.pdf` (288 pages), from
+`scripts/map_source_pdf.py`:
+
+| Test | SET | P1 | P2 | P3 | P4 | P5 | P6 | Transcript |
+|------|-----|----|----|----|----|----|----|------------|
+| 11 | 6 | 1 | 6 | 8 | 11 | 13 | 17 | 38 |
+| 12 | 6 | 20 | 25 | 27 | 29 | 32 | 35 | 49 |
+| 13 | 7 | 60 | 65 | 67 | 69 | 71 | 75 | 95 |
+| 14 | 7 | 78 | 82 | 84 | 86 | 89 | 92 | 106 |
+| 15 | 8 | 118 | 122 | 124 | 127 | 129 | 132 | 153 |
+| 16 | 8 | 135 | 139 | 142 | 144 | 146 | 150 | 164 |
+| 17 | 9 | 175 | 180 | 182 | 184 | 186 | 190 | 210 |
+| 18 | 9 | 192 | 197 | 199 | 202 | 204 | 207 | 221 |
+| 19 | 10 | 232 | 237 | 239 | 241 | 243 | 246 | 267 |
+| 20 | 10 | 249 | 254 | 256 | 258 | 261 | 264 | 278 |
+
+Each part's answer key is printed at the end of that part's own pages. Source
+quality is markedly better than SET 1–5: the only gap in all 380 questions is
+**test 11 Part 5 Q1**, whose answer must be reconstructed from the transcript.
 
 ### SET Boundaries in Questions PDF (Line Numbers)
 
